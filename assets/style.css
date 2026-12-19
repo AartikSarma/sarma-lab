@@ -236,3 +236,10 @@ p { margin: 0; }
 .ucsf-banner a.ucsf-sig span { font-size: 1.1rem; }
 .ucsf-banner a.ucsf-sig:hover span { text-decoration: underline; }
 .ucsf-banner a.ucsf-sig:hover { text-decoration: none; }
+/* v39: merged pages: in-page jump links on Research, publications as a section */
+.jump { display: flex; gap: 1.25rem; margin: 0.4rem 0 0; font-size: 0.95rem; }
+.jump a { font-weight: 600; }
+.pub-section { margin-top: 2.5rem; padding-top: 1.75rem; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+.pub-section .block-head { margin-bottom: 0.4rem; }
+#themes { scroll-margin-top: 1rem; }
+.page-contact .contact { margin-bottom: 1.5rem; }
