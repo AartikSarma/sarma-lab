@@ -258,9 +258,11 @@ p { margin: 0; }
 .tc-controls button { font: inherit; color: var(--fg); background: none; border: 1px solid var(--rule); border-radius: 999px; cursor: pointer; }
 .tc-prev, .tc-next { width: 2.25rem; height: 2.25rem; font-size: 1.3rem; line-height: 1; }
 .tc-pause { margin-left: auto; padding: 0.25rem 0.9rem; font-size: 0.85rem; }
-.tc-dots { display: flex; gap: 0.5rem; }
-.tc-dot { width: 0.8rem; height: 0.8rem; padding: 0; border-color: var(--fg) !important; }
-.tc-dot[aria-current="true"] { background: var(--fg) !important; }
+.tc-dots { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin-bottom: 1.25rem; border-bottom: 1px solid var(--rule); }
+.tc-dot { font: inherit; font-size: 0.95rem; color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; padding: 0.35rem 0 0.5rem; cursor: pointer; }
+.tc-dot:hover { color: var(--fg); }
+.tc-dot[aria-current="true"] { color: var(--fg); font-weight: 600; border-bottom-color: var(--accent); }
+.tc-dot:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .tc-controls button:hover { border-color: var(--fg); }
 .tc-controls button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 @media (max-width: 720px) {
@@ -275,3 +277,33 @@ p { margin: 0; }
 .page-research { gap: 1.25rem; }
 .page-head-tight + .carousel { margin-top: 0; }
 .pub-section .year { margin-top: 1.75rem; padding-top: 1.5rem; }
+
+/* v48 home key papers */
+.key-work { padding-top: 1.75rem; border-top: 1px solid var(--rule); }
+.key-work .block-head { margin-bottom: 1rem; }
+.kw-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2.5rem; }
+.kw h3 { font-size: 1.05rem; margin: 0; }
+@media (max-width: 720px) { .kw-grid { grid-template-columns: 1fr; } }
+/* v50: tighter theme cards */
+.carousel { padding: 1rem 1.5rem 0.85rem; }
+.tc-dots { margin-bottom: 1rem; }
+.tcard { grid-template-columns: minmax(0, 16rem) minmax(0, 1fr); gap: 1rem 2rem; }
+.tcard-text { gap: 0.45rem; max-width: 40rem; }
+.tcard-text p { font-size: 1rem; line-height: 1.55; }
+.tcard-text .mini { font-size: 0.9rem; line-height: 1.45; gap: 0.3rem; }
+.tc-controls { margin-top: 0.85rem; padding-top: 0.65rem; }
+/* v53: larger theme tabs; quiet controls at the top right of the tab row */
+.tc-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 0.5rem 1rem; flex-wrap: wrap; margin-bottom: 1.25rem; border-bottom: 1px solid var(--rule); }
+.tc-head .tc-dots { margin-bottom: 0; border-bottom: 0; gap: 0.25rem 1.75rem; }
+.tc-dot { font-size: 1.2rem; padding: 0.3rem 0 0.55rem; }
+.tc-dot[aria-current="true"] { font-weight: 700; }
+.tc-controls { margin: 0 0 0.45rem auto; padding: 0; border-top: 0; gap: 0.15rem; }
+.tc-controls button { border: 0; color: var(--muted); border-radius: 4px; }
+.tc-controls button:hover { color: var(--fg); background: var(--rule); }
+.tc-prev, .tc-next { width: 1.75rem; height: 1.75rem; font-size: 1.15rem; }
+.tc-pause { margin-left: 0.35rem; padding: 0.15rem 0.45rem; font-size: 0.8rem; }
+@media (max-width: 720px) { .tc-dot { font-size: 1.05rem; } .tc-head .tc-dots { gap: 0.25rem 1.1rem; } }
+/* v54: less space above page headings, on every page */
+.page { padding-top: 1.75rem; }
+h1 { font-size: clamp(1.6rem, 1.25rem + 1.4vw, 2.1rem); }
+.page-research { gap: 1rem; }
