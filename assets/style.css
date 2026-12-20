@@ -271,3 +271,7 @@ p { margin: 0; }
 /* v42: roles list on a theme card */
 .tcard-text .roles { margin: 0; padding-left: 1.1rem; font-size: 0.95rem; color: var(--muted); }
 .tcard-text .roles li + li { margin-top: 0.15rem; }
+/* v44: Research header without intro text; more room above each year divider */
+.page-research { gap: 1.25rem; }
+.page-head-tight + .carousel { margin-top: 0; }
+.pub-section .year { margin-top: 1.75rem; padding-top: 1.5rem; }
