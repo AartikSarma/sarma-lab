@@ -307,3 +307,10 @@ p { margin: 0; }
 .page { padding-top: 1.75rem; }
 h1 { font-size: clamp(1.6rem, 1.25rem + 1.4vw, 2.1rem); }
 .page-research { gap: 1rem; }
+/* v57: icon play/pause, same size as the arrows */
+.tc-pause { width: 1.75rem; height: 1.75rem; padding: 0; margin-left: 0.15rem; display: inline-flex; align-items: center; justify-content: center; }
+.tc-pause svg { display: block; }
+/* v58: controls centred on the tab text; icons all the same size and spacing */
+.tc-controls { margin: 0 0 0.8rem auto; gap: 0.25rem; align-items: center; }
+.tc-controls button { width: 1.75rem; height: 1.75rem; padding: 0; margin: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 1rem; }
+.tc-controls svg { display: block; }
