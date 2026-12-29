@@ -353,5 +353,3 @@ h1 { font-size: clamp(1.6rem, 1.25rem + 1.4vw, 2.1rem); }
 .people-list { display: flex; flex-direction: column; gap: 0.5rem; }
 .people-list li { display: flex; flex-wrap: wrap; gap: 0 0.6rem; align-items: baseline; }
 .people-list .muted { font-size: 0.95rem; }
-/* v71: past funding on one line */
-.past-funding { margin: 0.35rem 0 0; font-size: 0.95rem; }
