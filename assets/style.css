@@ -342,3 +342,16 @@ h1 { font-size: clamp(1.6rem, 1.25rem + 1.4vw, 2.1rem); }
   .chips button { flex: none; white-space: nowrap; font-size: 0.8rem; padding: 0.3rem 0.7rem; min-height: 2rem; }
   .tcard[aria-hidden="true"] { display: none !important; }
 }
+/* v67: CV link and profile icons under his name */
+.pi-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 1rem; margin: 0; font-size: 0.95rem; }
+.pi-links .ico { color: var(--muted); display: inline-flex; padding: 0.2rem; border-radius: 4px; }
+.pi-links .ico:hover, .pi-links .ico:focus-visible { color: var(--accent); }
+.pi-links svg { width: 1.15rem; height: 1.15rem; fill: currentColor; display: block; }
+/* v70: trainees on People */
+.trainees { display: flex; flex-direction: column; gap: 0.6rem; max-width: 38rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+.trainees h2 { font-size: 1.3rem; }
+.people-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.people-list li { display: flex; flex-wrap: wrap; gap: 0 0.6rem; align-items: baseline; }
+.people-list .muted { font-size: 0.95rem; }
+/* v71: past funding on one line */
+.past-funding { margin: 0.35rem 0 0; font-size: 0.95rem; }
